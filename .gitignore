@@ -1,0 +1,17 @@
+# Unity 自動產生，不用上傳
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Bb]uild/
+[Bb]uilds/
+
+# IDE
+.vs/
+*.csproj
+*.sln
+*.user
+
+# 本機備份
+claude_backup/
